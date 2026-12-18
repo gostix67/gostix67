@@ -10,4 +10,4 @@
 
 **Python 3.12** · **Ollama** · **Pydantic** · **pytest** · **GitHub Actions**
 
-[Демонстрация](https://github.com/gostix67/kinomaniak/blob/master/demo/telegram-desktop.mp4) · [Результаты 150 запросов](https://github.com/gostix67/kinomaniak/blob/master/local_results.json) · [Тесты](https://github.com/gostix67/kinomaniak/actions)
+[Видео с телефона · 56 с](https://raw.githubusercontent.com/gostix67/kinomaniak/master/demo/telegram-phone.mp4) · [Результаты 150 запросов](https://github.com/gostix67/kinomaniak/blob/master/local_results.json) · [Тесты](https://github.com/gostix67/kinomaniak/actions)
